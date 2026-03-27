@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" app:cardCornerRadius="16dp" app:cardElevation="4dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <!--  Color preview strip  -->
+        <View android:id="@+id/colorStrip" android:layout_width="match_parent" android:layout_height="80dp" android:background="@color/primary"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:id="@+id/tvName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Classic Professional" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/success" android:paddingHorizontal="8dp" android:paddingVertical="3dp" android:text="✓" android:textColor="@color/white" android:textSize="11sp" android:visibility="gone"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Perfect for IT, Finance" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

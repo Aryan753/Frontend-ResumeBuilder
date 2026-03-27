@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resume Builder AI</string>
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <!-- Google Web Client ID -->
+    <string name="default_web_client_id">358060674263-7ch4vm1i4a38cpd7j62q0i94jdfqaauk.apps.googleusercontent.com</string>
+    <!-- Resume -->
+    <string name="create_resume">Create Resume</string>
+    <string name="upload_resume">Upload Resume (FREE)</string>
+    <string name="my_resumes">My Resumes</string>
+    <string name="ats_score">ATS Score</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="free_resumes_remaining">%d free resumes left today</string>
+    <string name="daily_limit_reached">Daily free limit reached. Watch an ad to unlock a free resume.</string>
+    <string name="select_template">Select Template</string>
+    <!-- Experience level -->
+    <string name="are_you_fresher">Are you a Fresher or Experienced?</string>
+    <string name="fresher">Fresher (0–1 years)</string>
+    <string name="experienced">Experienced (1+ years)</string>
+    <string name="fresher_hint">AI will focus on education, projects, skills, internships</string>
+    <string name="experienced_hint">AI will highlight achievements, impact, leadership</string>
+    <!-- Ads -->
+    <string name="watch_ad_to_unlock">Watch a short ad to unlock 1 free resume</string>
+    <string name="ad_unlocked_resume">Ad watched! 1 free resume unlocked 🎉</string>
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <!-- Upload -->
+    <string name="upload_pdf_free">Upload your existing resume PDF — Always FREE</string>
+    <string name="upload_template">Upload your own PDF as template to edit</string>
+    <!-- General -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="loading">Loading…</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_general">Something went wrong. Please try again.</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+
+    <string name="hello_user">Hello 👋</string>
+    <string name="free_resumes_left">2 free resumes left today</string>
+    <string name="no_resumes">No resumes yet.\nTap + to create your first resume!</string>
+    <string name="create_new">Create New</string>
+    <string name="upload_pdf">Upload PDF</string>
+    <string name="profile_icon_desc">Profile</string>
+    <string name="fab_icon_desc">Menu</string>
+    <string name="banner_ads">ca-app-pub-5481587723663521/5186645661</string>
+
+</resources>

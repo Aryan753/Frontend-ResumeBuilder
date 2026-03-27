@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardCornerRadius="16dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/white">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <!--  Top row: title + ATS score  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="Resume Title" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:id="@+id/tvTemplate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_chip" android:paddingHorizontal="8dp" android:paddingVertical="2dp" android:text="Classic" android:textColor="@color/primary" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="DRAFT" android:textSize="11sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+            <!--  ATS Score Circle  -->
+            <LinearLayout android:id="@+id/atsScoreContainer" android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/bg_ats_circle" android:gravity="center" android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/tvAtsScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="85%" android:textColor="@color/white" android:textSize="13sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ATS" android:textColor="#CCDDFF" android:textSize="9sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Date  -->
+        <TextView android:id="@+id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Created: 01 Jan 2025" android:textColor="@color/text_hint" android:textSize="12sp"/>
+        <!--  Divider  -->
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:background="@color/divider"/>
+        <!--  Action buttons  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="end" android:orientation="horizontal">
+            <ImageButton android:id="@+id/btnAts" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="ATS Score" android:padding="6dp" android:src="@android:drawable/ic_menu_info_details" app:tint="@color/primary"/>
+            <ImageButton android:id="@+id/btnDownload" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Download" android:padding="6dp" android:src="@android:drawable/ic_menu_save" app:tint="@color/success"/>
+            <ImageButton android:id="@+id/btnDelete" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Delete" android:padding="6dp" android:src="@android:drawable/ic_menu_delete" app:tint="@color/error"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

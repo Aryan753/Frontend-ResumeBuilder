@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1A3A5C</color>
+    <color name="primary_dark">#0F2540</color>
+    <color name="primary_light">#2E5F8A</color>
+    <color name="accent">#F0A500</color>
+    <color name="accent_light">#FFD166</color>
+
+    <!-- Status Colors -->
+    <color name="success">#2ECC71</color>
+    <color name="success_light">#D5F5E3</color>
+    <color name="warning">#F39C12</color>
+    <color name="error">#E74C3C</color>
+    <color name="error_light">#FADBD8</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#5A5A7A</color>
+    <color name="text_hint">#9E9EBE</color>
+    <color name="divider">#E8E8F0</color>
+    <color name="background">#F5F6FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <!-- Template Colors -->
+    <color name="template_blue">#1A3A5C</color>
+    <color name="template_dark">#2D2D2D</color>
+    <color name="template_minimal">#888888</color>
+    <color name="template_green">#1B6B3A</color>
+    <color name="template_gold">#C9A84C</color>
+
+    <!-- ATS Score Colors -->
+    <color name="score_excellent">#27AE60</color>
+    <color name="score_good">#2ECC71</color>
+    <color name="score_average">#F39C12</color>
+    <color name="score_poor">#E74C3C</color>
+
+    <!-- Overlay -->
+    <color name="overlay">#80000000</color>
+    <color name="shimmer_base">#895B5B</color>
+    <color name="shimmer_highlight">#231E1E</color>
+</resources>

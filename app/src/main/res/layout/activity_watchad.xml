@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/ivReward"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_menu_agenda"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"
+        app:tint="@color/accent" />
+    <TextView android:id="@+id/tvdesc"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎬 Watch a Short Ad" android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold" android:gravity="center"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="Watch a short video ad to unlock\n1 FREE resume creation" android:textColor="@color/text_secondary" android:textSize="15sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:background="#EEF4FF" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✅ Free resume creation" android:textColor="@color/primary" android:textSize="13sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="✅ ATS optimization included" android:textColor="@color/primary" android:textSize="13sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="✅ PDF download included" android:textColor="@color/primary" android:textSize="13sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="⏱ Ad takes 15-30 seconds" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center" android:text="Tap below to watch the ad" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+    <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:indeterminateTint="@color/primary" android:visibility="gone"/>
+    <Button android:id="@+id/btnWatchAd" style="@style/Widget.ResumeBuilder.Button.Primary" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="20dp" android:text="▶ Watch Ad — Get Free Resume" android:textSize="16sp"/>
+    <Button android:id="@+id/btnBack" style="@style/Widget.ResumeBuilder.Button.Outline" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:text="Cancel" android:textColor="@color/text_secondary"/>
+</LinearLayout>
